@@ -1,0 +1,15 @@
+date,category,amount,payment_method,description
+2026-04-01,Food,25.50,Credit Card,Lunch at Chipotle
+2026-04-02,Utilities,120.00,Bank Transfer,Electricity Bill
+2026-04-05,Entertainment,15.00,Debit Card,Netflix Subscription
+2026-04-10,Food,45.20,Credit Card,Grocery Shopping
+2026-04-12,Transport,30.00,Cash,Gas Station
+2026-04-15,Rent,1200.00,Bank Transfer,Monthly Rent
+2026-04-18,Food,12.50,Cash,Coffee Shop
+2026-04-20,Shopping,85.00,Credit Card,New Running Shoes
+2026-04-25,Utilities,45.00,Bank Transfer,Water Bill
+2026-04-28,Food,60.00,Credit Card,Dinner with Friends
+2026-05-01,Food,22.00,Credit Card,Lunch takeout
+2026-05-02,Shopping,35.00,Debit Card,Book Store
+2026-05-04,Transport,25.00,Cash,Uber ride
+2026-05-05,Food,55.00,Credit Card,Weekly Groceries
